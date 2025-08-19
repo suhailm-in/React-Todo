@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/React-Todo/static/css/main.eb6200f1.css",
+    "main.js": "/React-Todo/static/js/main.1566cb34.js",
+    "static/js/453.da735b4c.chunk.js": "/React-Todo/static/js/453.da735b4c.chunk.js",
+    "static/media/baloopaaji2-regular-webfont.woff": "/React-Todo/static/media/baloopaaji2-regular-webfont.6ee69e188829bb6058e9.woff",
+    "static/media/baloopaaji2-regular-webfont.woff2": "/React-Todo/static/media/baloopaaji2-regular-webfont.02d4c6e5ab2a27544ab2.woff2",
+    "static/media/delete.svg": "/React-Todo/static/media/delete.7c228be695c11f912732b47784104350.svg",
+    "index.html": "/React-Todo/index.html",
+    "static/media/revert.svg": "/React-Todo/static/media/revert.74d214422cba601d0914891eccdbe4ef.svg",
+    "static/media/plus.svg": "/React-Todo/static/media/plus.19bbb341fb5456e964a1569924f69873.svg",
+    "static/media/tick-green.svg": "/React-Todo/static/media/tick-green.b01db653d28ca6c03db027cb8c88498d.svg",
+    "main.eb6200f1.css.map": "/React-Todo/static/css/main.eb6200f1.css.map",
+    "main.1566cb34.js.map": "/React-Todo/static/js/main.1566cb34.js.map",
+    "453.da735b4c.chunk.js.map": "/React-Todo/static/js/453.da735b4c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.eb6200f1.css",
+    "static/js/main.1566cb34.js"
+  ]
+}
